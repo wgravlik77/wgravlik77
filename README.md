@@ -1,1 +1,1 @@
-[![My Skills](https://skillicons.dev/icons?i=dart,flutter,rust)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=dart,flutter,cpp)](https://skillicons.dev)
